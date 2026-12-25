@@ -1,0 +1,14 @@
+export const CANVAS_WIDTH = 600;
+export const CANVAS_HEIGHT = 800;
+export const BIRD_X = 100;
+export const BIRD_Y_START = 400;
+export const BIRD_SIZE = 34;
+export const PIPE_WIDTH = 80;
+export const GAP_SIZE = 180;
+export const GRAVITY = 0.4;
+export const JUMP_STRENGTH = -7;
+export const GAME_SPEED = 200;
+export const PIPE_SPACING = 300;
+export const GROUND_HEIGHT = 80;
+export const MAX_ROTATION = 90;
+export const MIN_ROTATION = -25;
